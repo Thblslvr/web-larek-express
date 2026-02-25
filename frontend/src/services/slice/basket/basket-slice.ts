@@ -24,7 +24,10 @@ export const basketSlice = createSlice({
 			state.items = state.items.filter(item => {
 				return item._id !== action.payload;
 			});
+<<<<<<< HEAD
 			state.totalCount--;
+=======
+>>>>>>> d73b935 (Initialize admin)
 		},
 		resetBasket: () => initialState,
 	},
