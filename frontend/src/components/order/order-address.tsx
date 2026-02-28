@@ -18,33 +18,19 @@ export function OrderAddress() {
 	const orderPersistData = useSelector(selectOrderInfo);
 	const { setInfo } = useActionCreators(orderActions);
 	const formRef = useRef<HTMLFormElement | null>(null);
-<<<<<<< HEAD
 	const { values, handleChange, errors, isValid, setValuesForm  } =
-=======
-	const { values, handleChange, errors, isValid, setValuesForm } =
->>>>>>> d73b935 (Initialize admin)
 		useFormWithValidation<PaymentFormValues>({
 			address: "",
 			payment: PaymentType.Online,
 		}, formRef.current);
-<<<<<<< HEAD
 
 	useEffect(() => {
 			setValuesForm({
 				address: orderPersistData.address,
 				payment: PaymentType.Online
 			});
-		}, [orderPersistData]);
+		}, [orderPersistData, setValuesForm]);
 	
-=======
-		
-	useEffect(() => {
-		setValuesForm({
-			address: orderPersistData.address,
-			payment: PaymentType.Online
-		});
-	}, [orderPersistData]);
->>>>>>> d73b935 (Initialize admin)
 
 	const nextStep = () => {
 		setInfo(values);

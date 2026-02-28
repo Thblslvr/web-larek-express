@@ -7,8 +7,8 @@ export const validateProductBody = celebrate({
       fileName: Joi.string().required(),
       originalName: Joi.string().required(),
     }).required(),
-    category: Joi.string().required(),
-    description: Joi.string().allow('', null),
+    category: Joi.string().min(2).max(30).required(),
+    description: Joi.string().allow('', null).max(200),
     price: Joi.number().allow(null),
   }),
 });
@@ -26,4 +26,3 @@ export const validateOrderBody = celebrate({
       .required(),
   }),
 });
-

@@ -34,10 +34,13 @@ const productSchema = new Schema<IProduct>({
   category: {
     type: String,
     required: [true, 'Поле "category" должно быть заполнено'],
+    minlength: [2, 'Минимальная длина поля "category" - 2'],
+    maxlength: [30, 'Максимальная длина поля "category" - 30'],
   },
   description: {
     type: String,
     required: false,
+    maxlength: [200, 'Максимальная длина поля "description" - 200'],
   },
   price: {
     type: Number,

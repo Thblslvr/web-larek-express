@@ -32,5 +32,15 @@
     }
   },
   "include": ["src"],
+  "exclude": [
+    "src/components/admin",
+    "src/components/card-admin",
+    "src/components/protected-route",
+    "src/components/select",
+    "src/pages/admin",
+    "src/pages/login",
+    "src/pages/register",
+    "src/services/slice/user"
+  ],
   "references": [{ "path": "./tsconfig.node.json" }]
 }

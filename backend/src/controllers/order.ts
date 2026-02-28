@@ -3,15 +3,13 @@ import { faker } from '@faker-js/faker';
 import Product from '../models/product';
 import BadRequestError from '../errors/bad-request-error';
 
-export const createOrder = async (
+const createOrder = async (
   req: Request,
   res: Response,
   next: NextFunction,
 ) => {
   try {
-    const {
-      payment, email, phone, address, total, items,
-    } = req.body;
+    const { total, items } = req.body;
 
     const products = await Product.find({ _id: { $in: items } });
 
@@ -50,3 +48,5 @@ export const createOrder = async (
     return next(error);
   }
 };
+
+export default createOrder;

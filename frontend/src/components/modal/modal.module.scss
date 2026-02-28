@@ -1,10 +1,7 @@
 .modal {
   @include mixins.sublayer;
   height: max-content;
-<<<<<<< HEAD
   position: fixed;
-=======
->>>>>>> d73b935 (Initialize admin)
   display: none;
   justify-content: center;
   z-index: 100;

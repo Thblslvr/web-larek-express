@@ -1,19 +1,11 @@
 import react from '@vitejs/plugin-react';
 import { resolve } from 'path';
 import { defineConfig } from 'vite';
-<<<<<<< HEAD
-=======
-import svgr from "vite-plugin-svgr";
->>>>>>> d73b935 (Initialize admin)
 import tsconfigPaths from 'vite-tsconfig-paths';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-<<<<<<< HEAD
   plugins: [react(), tsconfigPaths({root: __dirname})],
-=======
-  plugins: [ svgr(), react(), tsconfigPaths({root: __dirname})],
->>>>>>> d73b935 (Initialize admin)
   resolve: {
     alias: {
       $fonts: resolve('./src/vendor/fonts'),
