@@ -61,8 +61,8 @@ const RouteComponent = () => {
 				<Route path={AppRoute.Basket} element={<Basket />} />
 				<Route path={AppRoute.Order} element={<Order />}>
 					<Route path={AppRoute.OrderAddress} element={<OrderAddress />} />
-					<Route path={AppRoute.OrderAddress} element={<OrderContacts />} />
-					<Route path={AppRoute.OrderAddress} element={<OrderSuccess />} />
+					<Route path={AppRoute.OrderContacts} element={<OrderContacts />} />
+					<Route path={AppRoute.OrderSuccess} element={<OrderSuccess />} />
 				</Route>
 				<Route path={AppRoute.Product} element={<CardDetails />} />
 			</Routes>
@@ -90,7 +90,6 @@ const RouteComponent = () => {
 
 const ProviderComponent = ({ children }: PropsWithChildren) => (
 	<Provider store={store}>
-		{' '}
 		<PersistGate persistor={persistor}>{children}</PersistGate>
 	</Provider>
 );
